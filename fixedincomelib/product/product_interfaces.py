@@ -16,7 +16,7 @@ class ProductBuilderRegistry(Registry):
         self._map[key] = value
 
 class ProductVisitor(metaclass=ABCMeta):
-    pass
+    """Marker base class for product visitors."""
 
 class Product(metaclass=ABCMeta):
     
